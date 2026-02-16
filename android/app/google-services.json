@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "503336423433",
+    "project_id": "pawnestproject",
+    "storage_bucket": "pawnestproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503336423433:android:3a185c4e432cf1412da8d8",
+        "android_client_info": {
+          "package_name": "com.example.pawnest_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7vaBizBEQOy-4KD1P-m36BqkrhZbNT98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503336423433:android:73c2352ccbadda2d2da8d8",
+        "android_client_info": {
+          "package_name": "com.example.pawnestpartnerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7vaBizBEQOy-4KD1P-m36BqkrhZbNT98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503336423433:android:6d4cbedfb8473f052da8d8",
+        "android_client_info": {
+          "package_name": "com.example.pawnestuserapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7vaBizBEQOy-4KD1P-m36BqkrhZbNT98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
